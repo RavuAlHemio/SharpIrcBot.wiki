@@ -42,7 +42,7 @@ Any command containing `msg` can also be written with `mail` (`!mail`, `!smail`,
 * `!upquote` or `!uq`: Adds a +1 vote from you to the most recently added or displayed quote.
 * `!downquote` or `!dq`: Adds a -1 vote from you to the most recently added or displayed quote.
 
-Multiple uses of `!upquote` and `!downquote` replace your most recent vote on that quote. When a quote's vote count drops below a specific threshold, the quote is not displayed anymore.
+Multiple uses of `!upquote` and `!downquote` replace your most recent vote on that quote. When a quote's vote count drops below a specific threshold, the quote is not displayed anymore (unless the `!any...` command variant is used).
 
 ## Smileys
 
