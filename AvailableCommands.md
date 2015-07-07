@@ -1,0 +1,66 @@
+# List of available modules and their commands
+
+## Allograph
+
+The *Allograph* module has no commands per se. Just write something that it detects and it may respond.
+
+## Belch
+
+* `!belch`: The bot responds with `* BotNick belches loudly`.
+* `!skittles MESSAGE`: The bot responds with *MESSAGE* painted in the colors of the rainbow.
+
+## GroupPressure
+
+The *GroupPressure* module has no commands per se. Posting the same message multiple times makes the bot post it as well.
+
+## LinkInfo
+
+* `!link URL`: Shows information about the given URL.
+* `!lastlink`: Shows information about the last URL that was posted.
+
+## Messenger
+
+* `!msg USER MESSAGE` or `!msg USER: MESSAGE`: Send *MESSAGE* to *USER*. It will be delivered the next time they write something.
+* `!smsg USER MESSAGE` or `!smsg USER: MESSAGE`: Send *MESSAGE* to *USER* like with `!msg`, but don't answer with a confirmation if it has been sent successfully. (The *s* is for *silent*.)
+* `!delivermsg NUMBER`: If more than a specific amount of messages would be delivered at once, the user is only informed about them and can have them delivered at their leisure using this command. The number is the maximum number of messages to deliver at once.
+* `!replaymsg NUMBER`: Re-delivers the most recent messages. The number is the maximum number of messages to replay.
+* `!ignoremail USER`: Places a user on your ignore list. They then cannot send messages to you.
+* `!unignoremail USER`: Removes a user from your ignore list.
+
+Any command containing `msg` can also be written with `mail` (`!mail`, `!smail`, `!delivermail`, `!replaymail`, `!ignoremail`, `!unignoremail`). The syntax of its arguments remains unchanged.
+
+## Quotes
+
+* `!addquote QUOTE`: Adds the given quote to the quote database.
+* `!remember USER FRAGMENT`: Adds a message posted recently by a specific user and containing a specific text fragment to the quote database.
+* `!quote`: Displays a random quote.
+* `!quote FRAGMENT`: Displays a random quote that contains the given text fragment.
+* `!quoteuser USER`: Displays a random quote added or said by that user.
+* `!upquote`: Adds a +1 vote from you to the most recently displayed quote.
+* `!downquote`: Adds a -1 vote from you to the most recently displayed quote.
+
+Multiple uses of `!upquote` and `!downquote` replace your most recent vote. When a quote's vote count drops below a specific threshold, the quote is not displayed anymore.
+
+## Smileys
+
+* `!smileys`: Sends you a list of all the available smileys via private message.
+
+Note: IRC itself does not support smileys; the list must be held in tandem with the canonical smiley list in the web client (or whichever client the majority of users uses).
+
+## Sockpuppet
+
+* `!sockpuppet COMMAND` (private message only): Sends the given raw IRC message to the server. This functionality is only available to specific users due to its limitless potential for abuse.
+
+## Thanks
+
+* `!thank USER`: Thanks a user.
+* `!thank --force USER`: Thanks a user even if they are not logged in via NickServ.
+** `!thx USER` and `!thanks USER` are aliases for `!thank USER`. They also support the `--force` option.
+* `!thanked USER`: Shows how often a user has been thanked and which users have been most grateful to them.
+* `!topthanked`: Lists the users with the most thanks.
+
+## UnoBot
+
+* `??join`: Makes the bot join a Uno game using `!botjoin`.
+* `??leave`: Make the bot leave a Uno game using `!leave`.
+* `??color COLOR`: The bot will prioritize switching to the given color if it means preventing someone else from taking the victory.
