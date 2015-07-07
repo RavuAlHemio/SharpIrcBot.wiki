@@ -52,7 +52,9 @@ Note: IRC itself does not support smileys; the list must be held in tandem with 
 
 ## Sockpuppet
 
-* `!sockpuppet COMMAND` (private message only): Sends the given raw IRC message to the server. This functionality is only available to specific users due to its limitless potential for abuse.
+Note: *Sockpuppet* only accepts commands via private message.
+
+* `!sockpuppet COMMAND`: Sends the given raw IRC message to the server. This functionality is only available to specific users due to its limitless potential for abuse.
 
 ## Thanks
 
