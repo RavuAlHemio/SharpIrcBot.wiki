@@ -58,7 +58,7 @@ Note: IRC itself does not support smileys; the list must be held in tandem with 
 
 * `!thank USER`: Thanks a user.
 * `!thank --force USER`: Thanks a user even if they are not logged in via NickServ.
-** `!thx USER` and `!thanks USER` are aliases for `!thank USER`. They also support the `--force` option.
+  * `!thx USER` and `!thanks USER` are aliases for `!thank USER`. They also support the `--force` option.
 * `!thanked USER`: Shows how often a user has been thanked and which users have been most grateful to them.
 * `!topthanked`: Lists the users with the most thanks.
 
