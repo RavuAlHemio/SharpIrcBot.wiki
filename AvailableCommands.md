@@ -34,10 +34,13 @@ Any command containing `msg` can also be written with `mail` (`!mail`, `!smail`,
 * `!addquote QUOTE`: Adds the given quote to the quote database.
 * `!remember USER FRAGMENT`: Adds a message posted recently by a specific user and containing a specific text fragment to the quote database.
 * `!quote`: Displays a random quote.
+* `!anyquote`: Displays a random quote, choosing from downvoted ones too.
 * `!quote FRAGMENT`: Displays a random quote that contains the given text fragment.
+* `!anyquote FRAGMENT`: Displays a random quote that contains the given text fragment, choosing from downvoted ones too.
 * `!quoteuser USER`: Displays a random quote added or said by that user.
-* `!upquote`: Adds a +1 vote from you to the most recently displayed quote.
-* `!downquote`: Adds a -1 vote from you to the most recently displayed quote.
+* `!anyquoteuser USER`: Displays a random quote added or said by that user, choosing from downvoted ones too.
+* `!upquote` or `!uq`: Adds a +1 vote from you to the most recently added or displayed quote.
+* `!downquote` or `!dq`: Adds a -1 vote from you to the most recently added or displayed quote.
 
 Multiple uses of `!upquote` and `!downquote` replace your most recent vote on that quote. When a quote's vote count drops below a specific threshold, the quote is not displayed anymore.
 
