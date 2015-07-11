@@ -24,8 +24,8 @@ The *GroupPressure* module has no commands per se. Posting the same message mult
 * `!smsg USER MESSAGE` or `!smsg USER: MESSAGE`: Send *MESSAGE* to *USER* like with `!msg`, but don't answer with a confirmation if it has been sent successfully. (The *s* is for *silent*.)
 * `!delivermsg NUMBER`: If more than a specific amount of messages would be delivered at once, the user is only informed about them and can have them delivered at their leisure using this command. The number is the maximum number of messages to deliver at once.
 * `!replaymsg NUMBER`: Re-delivers the most recent messages. The number is the maximum number of messages to replay.
-* `!ignoremail USER`: Places a user on your ignore list. They then cannot send messages to you.
-* `!unignoremail USER`: Removes a user from your ignore list.
+* `!ignoremsg USER`: Places a user on your ignore list. They then cannot send messages to you.
+* `!unignoremsg USER`: Removes a user from your ignore list.
 
 Any command containing `msg` can also be written with `mail` (`!mail`, `!smail`, `!delivermail`, `!replaymail`, `!ignoremail`, `!unignoremail`). The syntax of its arguments remains unchanged.
 
