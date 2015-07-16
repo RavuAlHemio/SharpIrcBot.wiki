@@ -9,6 +9,18 @@ The *Allograph* module has no commands per se. Just write something that it dete
 * `!belch`: The bot responds with `* BotNick belches loudly`.
 * `!skittles MESSAGE`: The bot responds with *MESSAGE* painted in the colors of the rainbow.
 
+## DatabaseNickMappingPlugin
+
+* `!pseudoregister NICK`: Registers *NICK* with the system (as a base nick) without linking another nick to it.
+* `!pseudounregister NICK`: Unregisters *NICK* from the system, taking all the linked nicks with it. *NICK* must be a base nick.
+* `!linknicks NICK NEWALIAS`: Registers *NEWALIAS* to be an alias for *NICK*. The following may happen:
+  * *NICK* is a base or linked nick and *NEWALIAS* has not been found in the database. *NEWALIAS* is linked to the same base nick as *NICK*.
+  * *NICK* has not been found in the database and *NEWALIAS* is a base or linked nick. *NICK* is linked to the same base nick as *NEWALIAS*. ("exchanged arguments" mode)
+  * Both *NICK* and *NEWALIAS* are base or linked nicks (individually). An error is output.
+  * Neither *NICK* nor *NEWALIAS* are found in the database. *NICK* is registered as a base nick and *NEWALIAS* is linked to it.
+* `!unlinknick NICK`: Unlinks *NICK* from its base nick.
+* `!basenick NICK`: Outputs the base nick for *NICK*.
+
 ## GroupPressure
 
 The *GroupPressure* module has no commands per se. Posting the same message multiple times makes the bot post it as well.
