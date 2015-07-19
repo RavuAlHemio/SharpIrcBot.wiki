@@ -78,6 +78,8 @@ Note: *Sockpuppet* only accepts commands via private message.
 
 ## UnoBot
 
-* `??join`: Makes the bot join a Uno game using `!botjoin`.
-* `??leave`: Make the bot leave a Uno game using `!leave`.
+* `?join`: Makes the bot join an Uno game using `!botjoin`. (Also makes other bots join.)
+* `?join NICKNAME`: Makes only the bot with the given nickname join an Uno game using `!botjoin`.
+* `?leave`: Makes the bot leave an Uno game using `!leave`. (Also makes other bots leave.)
+* `?leave NICKNAME`: Makes only the bot with the given nickname leave an Uno game using `!leave`.
 * `??color COLOR`: The bot will prioritize switching to the given color if it means preventing someone else from taking the victory.
