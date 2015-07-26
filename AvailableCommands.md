@@ -5,11 +5,13 @@
 The *Allograph* module has no commands per se. Just write something that it detects and it may respond.
 
 ## Belch
+### Channel commands
 
 * `!belch`: The bot responds with `* BotNick belches loudly`.
 * `!skittles MESSAGE`: The bot responds with *MESSAGE* painted in the colors of the rainbow.
 
 ## DatabaseNickMappingPlugin
+### Channel commands
 
 * `!pseudoregister NICK`: Registers *NICK* with the system (as a base nick) without linking another nick to it.
 * `!pseudounregister NICK`: Unregisters *NICK* from the system, taking all the linked nicks with it. *NICK* must be a base nick.
@@ -26,11 +28,13 @@ The *Allograph* module has no commands per se. Just write something that it dete
 The *GroupPressure* module has no commands per se. Posting the same message multiple times makes the bot post it as well.
 
 ## LinkInfo
+### Channel commands
 
 * `!link URL`: Shows information about the given URL.
 * `!lastlink`: Shows information about the last URL that was posted.
 
 ## Messenger
+### Channel commands
 
 * `!msg USER MESSAGE` or `!msg USER: MESSAGE`: Send *MESSAGE* to *USER*. It will be delivered the next time they write something.
 * `!smsg USER MESSAGE` or `!smsg USER: MESSAGE`: Send *MESSAGE* to *USER* like with `!msg`, but don't answer with a confirmation if it has been sent successfully. (The *s* is for *silent*.)
@@ -42,9 +46,8 @@ The *GroupPressure* module has no commands per se. Posting the same message mult
 Any command containing `msg` can also be written with `mail` (`!mail`, `!smail`, `!delivermail`, `!replaymail`, `!ignoremail`, `!unignoremail`). The syntax of its arguments remains unchanged.
 
 ## Quotes
+### Channel and private message commands
 
-* `!addquote QUOTE`: Adds the given quote to the quote database.
-* `!remember USER FRAGMENT`: Adds a message posted recently by a specific user and containing a specific text fragment to the quote database.
 * `!quote`: Displays a random quote.
 * `!anyquote`: Displays a random quote, choosing from downvoted ones too.
 * `!quote FRAGMENT`: Displays a random quote that contains the given text fragment.
@@ -56,19 +59,25 @@ Any command containing `msg` can also be written with `mail` (`!mail`, `!smail`,
 
 Multiple uses of `!upquote` and `!downquote` replace your most recent vote on that quote. When a quote's vote count drops below a specific threshold, the quote is not displayed anymore (unless the `!any...` command variant is used).
 
+### Channel commands
+
+* `!addquote QUOTE`: Adds the given quote to the quote database.
+* `!remember USER FRAGMENT`: Adds a message posted recently by a specific user and containing a specific text fragment to the quote database.
+
 ## Smileys
+### Channel commands
 
 * `!smileys`: Sends you a list of all the available smileys via private message.
 
 Note: IRC itself does not support smileys; the list must be held in tandem with the canonical smiley list in the web client (or whichever client the majority of users uses).
 
 ## Sockpuppet
-
-Note: *Sockpuppet* only accepts commands via private message.
+### Private message commands
 
 * `!sockpuppet COMMAND`: Sends the given raw IRC message to the server. This functionality is only available to specific users due to its limitless potential for abuse.
 
 ## Thanks
+### Channel commands
 
 * `!thank USER`: Thanks a user.
 * `!thank --force USER`: Thanks a user even if they are not logged in via NickServ.
@@ -77,6 +86,7 @@ Note: *Sockpuppet* only accepts commands via private message.
 * `!topthanked`: Lists the users with the most thanks.
 
 ## UnoBot
+### Channel commands
 
 * `?join`: Makes the bot join an Uno game using `!botjoin`. (Also makes other bots join.)
 * `?join NICKNAME`: Makes only the bot with the given nickname join an Uno game using `!botjoin`.
