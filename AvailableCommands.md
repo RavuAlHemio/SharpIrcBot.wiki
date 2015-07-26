@@ -54,6 +54,7 @@ Any command containing `msg` can also be written with `mail` (`!mail`, `!smail`,
 * `!anyquote FRAGMENT`: Displays a random quote that contains the given text fragment, choosing from downvoted ones too.
 * `!quoteuser USER`: Displays a random quote added or said by that user.
 * `!anyquoteuser USER`: Displays a random quote added or said by that user, choosing from downvoted ones too.
+* `!rquote`, `!anyrquote`, `!rquoteuser`, `!anyrquoteuser`: Like their counterparts without the *r* (and with the same usage), but also show your rating of that quote next to the vote count.
 * `!upquote` or `!uq`: Adds a +1 vote from you to the most recently added or displayed quote.
 * `!downquote` or `!dq`: Adds a -1 vote from you to the most recently added or displayed quote.
 
