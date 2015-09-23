@@ -77,6 +77,13 @@ Note: IRC itself does not support smileys; the list must be held in tandem with 
 
 * `!sockpuppet COMMAND`: Sends the given raw IRC message to the server. This functionality is only available to specific users due to its limitless potential for abuse.
 
+## TextCommands
+
+### Channel and private message commands
+
+* `!eek`: Gives a short history of why the `:eek2:` smiley is named `:eek2:` when there is no `:eek:` smiley. (This is a frequently asked question.)
+* `!help`: Posts a link to this page.
+
 ## Thanks
 ### Channel commands
 
