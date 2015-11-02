@@ -51,8 +51,8 @@ Any command containing `msg` can also be written with `mail` (`!mail`, `!smail`,
 * `!quote`: Displays a random quote.
 * `!anyquote`: Displays a random quote, choosing from downvoted ones too.
 * `!badquote`: Displays a random quote, choosing only from downvoted ones.
-* `!quote FRAGMENT`, `!anyquote FRAGMENT`, `!badquote FRAGMENT`: Displays a random quote (according to the selection criteria `!quote`, `!anyquote` and `!badquote`, respectively) that contains the given text fragment.
-* `!quoteuser USER`, `!anyquoteuser USER`, `!badquoteuser USER`: Displays a random quote (according to the selection criteria `!quote`, `!anyquote` and `!badquote`, respectively) added or said by that user.
+* `!quote FRAGMENT`, `!anyquote FRAGMENT`, `!badquote FRAGMENT`: Displays a random quote (according to the selection criteria of `!quote`, `!anyquote` and `!badquote`, respectively) that contains the given text fragment.
+* `!quoteuser USER`, `!anyquoteuser USER`, `!badquoteuser USER`: Displays a random quote (according to the selection criteria of `!quote`, `!anyquote` and `!badquote`, respectively) added or said by that user.
 * `!nextquote`, `!nextanyquote`, `!nextbadquote`: Shows the next (good, any or bad, respectively) quote in a shuffled list of all quotes such that a quote is only displayed again when all the others have been displayed previously.
 * `!rquote`, `!anyrquote`, `!badrquote`, `!rquoteuser`, `!anyrquoteuser`, `!badrquoteuser`, `!nextrquote`, `!nextanyrquote`, `!nextbadrquote`: Like their counterparts without the *r* (and with the same usage), but also show your rating of that quote next to the vote count.
 * `!upquote` or `!uq`: Adds a +1 vote from you to the most recently added or displayed quote.
