@@ -32,6 +32,7 @@ The *GroupPressure* module has no commands per se. Posting the same message mult
 
 * `!link URL`: Shows information about the given URL.
 * `!lastlink`: Shows information about the last URL that was posted.
+* `!ll`: Alias for `!lastlink`.
 
 ## Messenger
 ### Channel commands
