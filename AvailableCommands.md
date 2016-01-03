@@ -46,6 +46,10 @@ The *GroupPressure* module has no commands per se. Posting the same message mult
 
 Any command containing `msg` can also be written with `mail` (`!mail`, `!smail`, `!delivermail`, `!replaymail`, `!ignoremail`, `!unignoremail`). The syntax of its arguments remains unchanged.
 
+## NewYear
+
+The *NewYear* module has no commands; it wishes people a happy New Year (more or less).
+
 ## Quotes
 ### Channel and private message commands
 
@@ -79,6 +83,8 @@ Note: IRC itself does not support smileys; the list must be held in tandem with 
 * `!sockpuppet COMMAND`: Sends the given raw IRC message to the server. This functionality is only available to specific users due to its limitless potential for abuse.
 
 ## TextCommands
+
+Note: This list is not exhaustive.
 
 ### Channel and private message commands
 
