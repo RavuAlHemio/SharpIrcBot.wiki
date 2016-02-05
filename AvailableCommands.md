@@ -23,6 +23,15 @@ The *Allograph* module has no commands per se. Just write something that it dete
 * `!unlinknick NICK`: Unlinks *NICK* from its base nick.
 * `!basenick NICK`: Outputs the base nick for *NICK*.
 
+## Dice
+### Channel commands
+* `!roll DICE`: Rolls a set of dice. Dice are specified by an optional number of dice, the letter `d`, and a required number of sides. Multiple dice sets can be delimited with a space or comma. Examples:
+** `!roll d6`: Rolls a six-sided die.
+** `!roll 1d6`: Also rolls a six-sided die.
+** `!roll 5d6`: Rolls five six-sided dice.
+** `!roll 10d6 d10`: Rolls ten six-sided dice and a ten-sided die.
+** `!roll 10d6, d10`: Also rolls ten six-sided dice and a ten-sided die.
+
 ## GroupPressure
 
 The *GroupPressure* module has no commands per se. Posting the same message multiple times makes the bot post it as well.
