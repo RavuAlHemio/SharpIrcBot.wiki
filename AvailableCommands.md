@@ -31,6 +31,8 @@ The *Allograph* module has no commands per se. Just write something that it dete
 ** `!roll 5d6`: Rolls five six-sided dice.
 ** `!roll 10d6 d10`: Rolls ten six-sided dice and a ten-sided die.
 ** `!roll 10d6, d10`: Also rolls ten six-sided dice and a ten-sided die.
+* `!yn QUESTION`: Answers a yes/no question.
+* `!decide OPTION or OPTION [or OPTION...]`: Chooses one of a few options. On rueckgr.at, options are delimited using slashes, semicolons, ` oder `, ` or `, or commas, in descending priority (first one to be found wins).
 
 ## GroupPressure
 
