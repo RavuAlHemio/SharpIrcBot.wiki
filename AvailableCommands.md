@@ -54,8 +54,10 @@ The *GroupPressure* module has no commands per se. Posting the same message mult
 * `!replaymsg NUMBER`: Re-delivers the most recent messages. The number is the maximum number of messages to replay.
 * `!ignoremsg USER`: Places a user on your ignore list. They then cannot send messages to you.
 * `!unignoremsg USER`: Removes a user from your ignore list.
+* `!msggone MSGS HOURSh`: Opt out of receiving messages for the next *HOURS* hours, and re-queue *MSGS* messages for delivery to you. Not that you must write an `h` after the number of hours.
+* `!msgback`: Receive messages again, and deliver any outstanding ones.
 
-Any command containing `msg` can also be written with `mail` (`!mail`, `!smail`, `!delivermail`, `!replaymail`, `!ignoremail`, `!unignoremail`). The syntax of its arguments remains unchanged.
+Any command containing `msg` can also be written with `mail` (`!mail`, `!smail`, `!delivermail`, `!replaymail`, `!ignoremail`, `!unignoremail`, `!mailgone`, `!mailback`). The syntax of its arguments remains unchanged.
 
 ## NewYear
 
