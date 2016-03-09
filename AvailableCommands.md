@@ -26,11 +26,11 @@ The *Allograph* module has no commands per se. Just write something that it dete
 ## Dice
 ### Channel commands
 * `!roll DICE`: Rolls a set of dice. Dice are specified by an optional number of dice, the letter `d`, and a required number of sides. Multiple dice sets can be delimited with a space or comma. Examples:
-** `!roll d6`: Rolls a six-sided die.
-** `!roll 1d6`: Also rolls a six-sided die.
-** `!roll 5d6`: Rolls five six-sided dice.
-** `!roll 10d6 d10`: Rolls ten six-sided dice and a ten-sided die.
-** `!roll 10d6, d10`: Also rolls ten six-sided dice and a ten-sided die.
+  * `!roll d6`: Rolls a six-sided die.
+  * `!roll 1d6`: Also rolls a six-sided die.
+  * `!roll 5d6`: Rolls five six-sided dice.
+  * `!roll 10d6 d10`: Rolls ten six-sided dice and a ten-sided die.
+  * `!roll 10d6, d10`: Also rolls ten six-sided dice and a ten-sided die.
 * `!yn QUESTION`: Answers a yes/no question.
 * `!decide OPTION or OPTION [or OPTION...]`: Chooses one of a few options. On rueckgr.at, options are delimited using slashes, semicolons, ` oder `, ` or `, or commas, in descending priority (first one to be found wins).
 
