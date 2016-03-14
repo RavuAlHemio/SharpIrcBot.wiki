@@ -122,3 +122,9 @@ Note: This list is not exhaustive.
 * `?leave`: Makes the bot leave an Uno game using `!leave`. (Also makes other bots leave.)
 * `?leave NICKNAME`: Makes only the bot with the given nickname leave an Uno game using `!leave`.
 * `??color COLOR`: The bot will prioritize switching to the given color if it means preventing someone else from taking the victory.
+
+## Weather
+### Channel commands
+
+* `!weather [LOCATION]`: Displays the current weather and a forecast for the given location or, if none is specified, the default location.
+** `!lweather [LOCATION]`: Same as `!weather`, but hides the name of the actual location.
