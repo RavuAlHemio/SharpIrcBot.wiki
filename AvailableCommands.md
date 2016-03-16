@@ -83,6 +83,13 @@ Multiple uses of `!upquote` and `!downquote` replace your most recent vote on th
 * `!addquote QUOTE`: Adds the given quote to the quote database.
 * `!remember USER FRAGMENT`: Adds a message posted recently by a specific user and containing a specific text fragment to the quote database.
 
+## Rejoin
+The bot may also join a channel it has been invited to (using IRC's `INVITE`) command, if the bot operator has activated this functionality.
+
+### Private message commands
+
+* `!invite CHANNEL`: Invites the bot to join the given channel, if the bot operator has activated this functionality.
+
 ## Smileys
 ### Channel commands
 
@@ -127,4 +134,4 @@ Note: This list is not exhaustive.
 ### Channel commands
 
 * `!weather [LOCATION]`: Displays the current weather and a forecast for the given location or, if none is specified, the default location.
-** `!lweather [LOCATION]`: Same as `!weather`, but hides the name of the actual location.
+  * `!lweather [LOCATION]`: Same as `!weather`, but hides the name of the actual location.
