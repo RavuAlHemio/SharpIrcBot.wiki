@@ -4,6 +4,11 @@
 
 The *Allograph* module has no commands per se. Just write something that it detects and it may respond.
 
+## AlsoKnownAs
+### Channel and private message commands
+
+* `!aka NICK`: List previous nicknames connecting from the IP address of this nickname.
+
 ## Belch
 ### Channel commands
 
