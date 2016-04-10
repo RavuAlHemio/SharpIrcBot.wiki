@@ -64,6 +64,8 @@ The *GroupPressure* module has no commands per se. Posting the same message mult
 
 Any command containing `msg` can also be written with `mail` (`!mail`, `!smail`, `!delivermail`, `!replaymail`, `!ignoremail`, `!unignoremail`, `!mailgone`, `!mailback`). The syntax of its arguments remains unchanged.
 
+If allowed by the bot's operator, multiple recipient usernames may be specified for one message (separated by semicolons).
+
 ## NewYear
 
 The *NewYear* module has no commands; it wishes people a happy New Year (more or less).
