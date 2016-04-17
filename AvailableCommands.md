@@ -50,6 +50,13 @@ The *GroupPressure* module has no commands per se. Posting the same message mult
 * `!lastlink`: Shows information about the last URL that was posted.
 * `!ll`: Alias for `!lastlink`.
 
+## LinkInfoOptIn
+### Channel commands
+
+All commands of `LinkInfo`, plus:
+* `!autolinkinfo`: Opts in to being shown information about all posted URLs automatically via private *NOTICE*.
+* `!noautolinkinfo`: Opts out of automatic link info again.
+
 ## Messenger
 ### Channel commands
 
@@ -105,9 +112,12 @@ The bot may also join a channel it has been invited to (using IRC's `INVITE`) co
 Note: IRC itself does not support smileys; the list must be held in tandem with the canonical smiley list in the web client (or whichever client the majority of users uses).
 
 ## Sockpuppet
-### Private message commands
 
-* `!sockpuppet COMMAND`: Sends the given raw IRC message to the server. This functionality is only available to specific users due to its limitless potential for abuse.
+All functionality in this module is only available to specific users due to its limitless potential for abuse.
+
+### Private message commands
+* `!reload`: Reloads the configuration of all plugins that support configuration reloading.
+* `!sockpuppet COMMAND`: Sends the given raw IRC message to the server.
 
 ## TextCommands
 
