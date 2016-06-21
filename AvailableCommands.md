@@ -73,6 +73,12 @@ Any command containing `msg` can also be written with `mail` (`!mail`, `!smail`,
 
 If allowed by the bot's operator, multiple recipient usernames may be specified for one message (separated by semicolons).
 
+### Private message commands
+
+* `!pm USER MESSAGE` or `!pm USER: MESSAGE` Send *MESSAGE* privately to *USER*. It will be delivered the next time they write something in a channel in which the bot is present.
+
+`!pmail` and `!pmsg` are aliases for `!pm`. If allowed by the bot's operator, multiple recipient usernames may be specified for one private message (separated by semicolons).
+
 ## NewYear
 
 The *NewYear* module has no commands; it wishes people a happy New Year (more or less).
