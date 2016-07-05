@@ -23,7 +23,7 @@ The *Allograph* module has no commands per se. Just write something that it dete
 * `!linknicks NICK NEWALIAS`: Registers *NEWALIAS* to be an alias for *NICK*. The following may happen:
   * *NICK* is a base or linked nick and *NEWALIAS* has not been found in the database. *NEWALIAS* is linked to the same base nick as *NICK*.
   * *NICK* has not been found in the database and *NEWALIAS* is a base or linked nick. *NICK* is linked to the same base nick as *NEWALIAS*. ("exchanged arguments" mode)
-  * Both *NICK* and *NEWALIAS* are base or linked nicks (individually). An error is output.
+  * *NICK* is either a base or a linked nick, and *NEWALIAS* is either a base or a linked nick. An error is output.
   * Neither *NICK* nor *NEWALIAS* are found in the database. *NICK* is registered as a base nick and *NEWALIAS* is linked to it.
 * `!unlinknick NICK`: Unlinks *NICK* from its base nick.
 * `!basenick NICK`: Outputs the base nick for *NICK*.
@@ -66,7 +66,7 @@ All commands of `LinkInfo`, plus:
 * `!replaymsg NUMBER`: Re-delivers the most recent messages. The number is the maximum number of messages to replay.
 * `!ignoremsg USER`: Places a user on your ignore list. They then cannot send messages to you.
 * `!unignoremsg USER`: Removes a user from your ignore list.
-* `!msggone MSGS HOURSh`: Opt out of receiving messages for the next *HOURS* hours, and re-queue *MSGS* messages for delivery to you. Not that you must write an `h` after the number of hours.
+* `!msggone MSGS HOURSh`: Opt out of receiving messages for the next *HOURS* hours, and re-queue *MSGS* messages for delivery to you. Note that you must write an `h` after the number of hours.
 * `!msgback`: Receive messages again, and deliver any outstanding ones.
 
 Any command containing `msg` can also be written with `mail` (`!mail`, `!smail`, `!delivermail`, `!replaymail`, `!ignoremail`, `!unignoremail`, `!mailgone`, `!mailback`). The syntax of its arguments remains unchanged.
@@ -123,7 +123,7 @@ All functionality in this module is only available to specific users due to its 
 
 ### Private message commands
 * `!reload`: Reloads the configuration of all plugins that support configuration reloading.
-* `!sockpuppet COMMAND`: Sends the given raw IRC message to the server.
+* `!sockpuppet RAWMESSAGE`: The bot sends the given raw IRC message to the server.
 
 ## TextCommands
 
