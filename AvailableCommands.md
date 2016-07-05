@@ -133,6 +133,8 @@ Note: This list is not exhaustive.
 
 * `!eek`: Gives a short history of why the `:eek2:` smiley is named `:eek2:` when there is no `:eek:` smiley. (This is a frequently asked question.)
 * `!help`: Posts a link to this page.
+* `!prost`: Gives you a brief toast.
+  * `!prost NICKNAME`: Gives a brief toast to the specified user.
 
 ## Thanks
 ### Channel commands
