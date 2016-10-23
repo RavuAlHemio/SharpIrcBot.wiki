@@ -160,3 +160,8 @@ Note: This list is not exhaustive.
 
 * `!weather [LOCATION]`: Displays the current weather and a forecast for the given location or, if none is specified, the default location.
   * `!lweather [LOCATION]`: Same as `!weather`, but hides the name of the actual location.
+
+## WhoDoYouThinkIs
+### Channel and private message commands
+
+* `!wdyti NICKNAME`: Displays the registered username for a nickname, or a message that the nickname is not registered.
