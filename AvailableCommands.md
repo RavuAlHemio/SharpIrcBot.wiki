@@ -43,6 +43,18 @@ The *Allograph* module has no commands per se. Just write something that it dete
 
 The *GroupPressure* module has no commands per se. Posting the same message multiple times makes the bot post it as well.
 
+## IKnewThat
+
+This module is useful for those situations where you wish to be deliberately obtuse for the sake of comedy without tainting your status as a knowledgeable person.
+
+### Channel commands
+
+* `!iknewthat KEYWORD`: Recalls a morsel of knowledge previously stored via PM using the `!iknowthat` command.
+
+### Private message commands
+
+* `!iknowthat KEYWORD KNOWLEDGE...`: Stores a morsel of knowledge under the given keyword, for later recall by `!iknewthat`.
+
 ## LinkInfo
 ### Channel commands
 
