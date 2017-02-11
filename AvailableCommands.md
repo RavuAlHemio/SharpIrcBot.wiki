@@ -45,7 +45,7 @@ The *GroupPressure* module has no commands per se. Posting the same message mult
 
 ## IKnewThat
 
-This module is useful for those situations where you wish to be deliberately obtuse for the sake of comedy without tainting your status as a knowledgeable person.
+This module is useful for those situations where you wish to be deliberately obtuse for the sake of comedy without tainting your status as a knowledgeable person. Prove that you actually knew the correct answer beforehand by having the bot vouch for you, recalling previously stored information and including a timestamp.
 
 ### Channel commands
 
