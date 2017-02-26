@@ -147,6 +147,8 @@ Note: This list is not exhaustive.
 * `!help`: Posts a link to this page.
 * `!prost`: Gives you a brief toast.
   * `!prost NICKNAME`: Gives a brief toast to the specified user.
+  * `!prost -r` or `!prost --random`: Gives a brief toast to a random user in the channel; recently active users are more likely to be picked.
+  * `!prost -R` or `!prost --really-random`: Gives a brief toast to a random user in the channel; all users are equally likely to be picked.
 
 ## Thanks
 ### Channel commands
