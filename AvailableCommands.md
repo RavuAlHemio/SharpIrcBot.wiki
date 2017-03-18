@@ -122,6 +122,21 @@ The bot may also join a channel it has been invited to (using IRC's `INVITE`) co
 
 * `!invite CHANNEL`: Invites the bot to join the given channel, if the bot operator has activated this functionality.
 
+## Sed
+### Channel commands
+
+* `s/REGEX/REPLACEMENT/FLAGS`: Outputs the last line matching `REGEX` with the text matching `REGEX` replaced with `REPLACEMENT`. The flags are optional (the terminating separator is not).
+** The separator must be one of `!"#$%&'*+,-./:;=?^_`|~`. If it should appear within `REGEX` or `REPLACEMENT`, it can be escaped using the backslash `\\`.
+** `REGEX` is constructed according to the .NET regular expression language.
+** `REPLACEMENT` is taken verbatim except for sed-style numeric references to capture groups (e.g. `\2`). Backslashes may be doubled for escaping purposes.
+** `FLAGS` is a combination of the following:
+*** `i`: Matches case-insensitively.
+*** `g`: Replaces all occurrences in the string, not only the first.
+*** `x`: Whitespace in `REGEX` is ignored.
+*** `n`: Only explicitly named groups are considered capture groups.
+*** a number: Instead of the first occurrence, the *n*th (zero-based) occurrence in the string is replaced, where *n* is the supplied number.
+*** Combining `g` and the number is interpreted according to GNU sed rules: replace the *n*th (zero-based) occurrence and all following it.
+
 ## Smileys
 ### Channel commands
 
