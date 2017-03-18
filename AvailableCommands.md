@@ -126,7 +126,7 @@ The bot may also join a channel it has been invited to (using IRC's `INVITE`) co
 ### Channel commands
 
 * `s/REGEX/REPLACEMENT/FLAGS`: Outputs the last line matching `REGEX` with the text matching `REGEX` replaced with `REPLACEMENT`. The flags are optional (the terminating separator is not).
-  * The separator must be one of `!"#$%&'*+,-./:;=?^_`|~`. If it should appear within `REGEX` or `REPLACEMENT`, it can be escaped using the backslash `\\`.
+  * The separator must be one of <code>!"#$%&'*+,-./:;=?^_&#96;|~</code>. If it should appear within `REGEX` or `REPLACEMENT`, it can be escaped using the backslash `\\`.
   * `REGEX` is constructed according to the .NET regular expression language.
   * `REPLACEMENT` is taken verbatim except for sed-style numeric references to capture groups (e.g. `\2`). Backslashes may be doubled for escaping purposes.
   * `FLAGS` is a combination of the following:
