@@ -14,6 +14,7 @@ The *Allograph* module has no commands per se. Just write something that it dete
 
 * `!belch`: The bot responds with `* BotNick belches loudly`.
 * `!skittles MESSAGE`: The bot responds with *MESSAGE* painted in the colors of the rainbow.
+* `!tel NUMBER`: Expands a US-style telephone number with letters to its fully numeric equivalent.
 
 ## DatabaseNickMappingPlugin
 ### Channel commands
