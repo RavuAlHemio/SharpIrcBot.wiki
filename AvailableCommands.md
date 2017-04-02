@@ -176,6 +176,13 @@ Note: This list is not exhaustive.
 * `!topthanked`: Lists the users who have received the most thanks.
 * `!topgrateful`: Lists the users who have given the most thanks.
 
+## Trivia
+### Channel commands
+
+* `!starttrivia`: Starts a trivia game.
+* `!stoptrivia`: Stops a running trivia game.
+* `!question`: Redisplays the current question.
+
 ## UnoBot
 ### Channel commands
 
