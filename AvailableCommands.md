@@ -137,6 +137,8 @@ The bot may also join a channel it has been invited to (using IRC's `INVITE`) co
     * `n`: Only explicitly named groups are considered capture groups.
     * a number: Instead of the first occurrence, the *n*th (zero-based) occurrence in the string is replaced, where *n* is the supplied number.
     * Combining `g` and the number is interpreted according to GNU sed rules: replace the *n*th (zero-based) occurrence and all following it.
+* `tr/FROM/TO/`: Transposes the characters such that each character in `FROM` is replaced by the corresponding character in `TO`. Both `FROM` and `TO` support ranges which can be specified using a hyphen.
+  * To transpose a hyphen itself, specify it as the first character, last character, a character immediately following a range, or escape it using a backslash.
 
 ## Smileys
 ### Channel commands
