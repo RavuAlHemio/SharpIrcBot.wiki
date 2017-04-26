@@ -73,8 +73,9 @@ All commands of `LinkInfo`, plus:
 ## Messenger
 ### Channel commands
 
-* `!msg USER MESSAGE` or `!msg USER: MESSAGE`: Send *MESSAGE* to *USER*. It will be delivered the next time they write something.
-* `!smsg USER MESSAGE` or `!smsg USER: MESSAGE`: Send *MESSAGE* to *USER* like with `!msg`, but don't answer with a confirmation if it has been sent successfully. (The *s* is for *silent*.)
+* `!msg [-x|--exact-nickname] USER MESSAGE` or `!msg [-x|--exact-nickname] USER: MESSAGE`: Send *MESSAGE* to *USER*. It will be delivered the next time they write something.
+  * `-x` or `--exact-nickname` ensures that the message is delivered to the user with the exact given nickname, ignoring linked nicknames and user accounts.
+* `!smsg [-x|--exact-nickname] USER MESSAGE` or `!smsg [-x|--exact-nickname] USER: MESSAGE`: Send *MESSAGE* to *USER* like with `!msg`, but don't answer with a confirmation if it has been sent successfully. (The *s* is for *silent*.)
 * `!delivermsg NUMBER`: If more than a specific amount of messages would be delivered at once, the user is only informed about them and can have them delivered at their leisure using this command. The number is the maximum number of messages to deliver at once.
 * `!replaymsg NUMBER`: Re-delivers the most recent messages. The number is the maximum number of messages to replay.
 * `!ignoremsg USER`: Places a user on your ignore list. They then cannot send messages to you.
@@ -88,7 +89,7 @@ If allowed by the bot's operator, multiple recipient usernames may be specified 
 
 ### Private message commands
 
-* `!pm USER MESSAGE` or `!pm USER: MESSAGE` Send *MESSAGE* privately to *USER*. It will be delivered the next time they write something in a channel in which the bot is present.
+* `!pm [-x|--exact-nickname] USER MESSAGE` or `!pm [-x|--exact-nickname] USER: MESSAGE` Send *MESSAGE* privately to *USER*. It will be delivered the next time they write something in a channel in which the bot is present.
 
 `!pmail` and `!pmsg` are aliases for `!pm`. If allowed by the bot's operator, multiple recipient usernames may be specified for one private message (separated by semicolons).
 
