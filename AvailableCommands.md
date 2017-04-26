@@ -99,17 +99,17 @@ The *NewYear* module has no commands; it wishes people a happy New Year (more or
 ## Quotes
 ### Channel and private message commands
 
-* `!quote`: Displays a random quote.
-* `!anyquote`: Displays a random quote, choosing from downvoted ones too.
-* `!badquote`: Displays a random quote, choosing only from downvoted ones.
-* `!quote FRAGMENT`, `!anyquote FRAGMENT`, `!badquote FRAGMENT`: Displays a random quote (according to the selection criteria of `!quote`, `!anyquote` and `!badquote`, respectively) that contains the given text fragment.
-* `!quoteuser USER`, `!anyquoteuser USER`, `!badquoteuser USER`: Displays a random quote (according to the selection criteria of `!quote`, `!anyquote` and `!badquote`, respectively) added or said by that user.
-* `!nextquote`, `!nextanyquote`, `!nextbadquote`: Shows the next (good, any or bad, respectively) quote in a shuffled list of all quotes such that a quote is only displayed again when all the others have been displayed previously.
-* `!rquote`, `!anyrquote`, `!badrquote`, `!rquoteuser`, `!anyrquoteuser`, `!badrquoteuser`, `!nextrquote`, `!nextanyrquote`, `!nextbadrquote`: Like their counterparts without the *r* (and with the same usage), but also show your rating of that quote next to the vote count.
+* `!quote [--any|--bad] [-r]`: Displays a random quote.
+  * The option `--any` chooses from all quotes, including downvoted ones.
+  * The option `--bad` chooses only from downvoted quotes.
+  * The option `-r` displays your rating of that quote next to the vote count.
+* `!quote [--any|--bad] [-r] FRAGMENT`: Displays a random quote that contains the given text fragment.
+* `!quoteuser [--any|--bad] [-r] USER`: Displays a random quote added or said by that user.
+* `!nextquote [--any|--bad] [-r]`: Shows the next quote in a shuffled list of all quotes such that a quote is only displayed again when all the others have been displayed previously.
 * `!upquote` or `!uq`: Adds a +1 vote from you to the most recently added or displayed quote.
 * `!downquote` or `!dq`: Adds a -1 vote from you to the most recently added or displayed quote.
 
-Multiple uses of `!upquote` and `!downquote` replace your most recent vote on that quote. When a quote's vote count drops below a specific threshold, the quote is not displayed anymore (unless an `!any...` command variant is used); using the `!bad...` command variants displays only such quotes.
+Multiple uses of `!upquote` and `!downquote` replace your most recent vote on that quote. When a quote's vote count drops below a specific threshold, the quote is not displayed anymore (unless the `--any` option variant is used); using the `--bad` option displays only such quotes.
 
 ### Channel commands
 
