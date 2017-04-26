@@ -175,6 +175,7 @@ Note: This list is not exhaustive.
 * `!thank --force USER`: Thanks a user even if they are not logged in via NickServ.
   * `!thx USER` and `!thanks USER` are aliases for `!thank USER`. They also support the `--force` option.
 * `!thanked USER`: Shows how often a user has been thanked and which users have been most grateful to them.
+* `!grateful USER`: Shows how often a user has thanked others and which users they have thanked most often.
 * `!topthanked`: Lists the users who have received the most thanks.
 * `!topgrateful`: Lists the users who have given the most thanks.
 
