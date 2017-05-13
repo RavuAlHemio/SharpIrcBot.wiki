@@ -1,5 +1,7 @@
 # List of available modules and their commands
 
+This text assumes that the command prefix character is `!`. This can be changed in the configuration file.
+
 ## Allograph
 
 The *Allograph* module has no commands per se. Just write something that it detects and it may respond.
@@ -28,6 +30,11 @@ The *Allograph* module has no commands per se. Just write something that it dete
   * Neither *NICK* nor *NEWALIAS* are found in the database. *NICK* is registered as a base nick and *NEWALIAS* is linked to it.
 * `!unlinknick NICK`: Unlinks *NICK* from its base nick.
 * `!basenick NICK`: Outputs the base nick for *NICK*.
+
+## Demoderation
+### Channel commands
+* Most channel commands are set up by channel operators. When used, they temporarily kickban the user who had last posted a detected message.
+* `!dmabuse NICK COMMANDNAME`: Channel operator-only command. When the user with nickname `NICK` abuses `COMMANDNAME`, this command reverts the temporary ban on the original target, temporarily bans `NICK` instead, and places `NICK` on cooldown from using `COMMANDNAME` again.
 
 ## Dice
 ### Channel commands
