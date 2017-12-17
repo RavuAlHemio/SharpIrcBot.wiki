@@ -22,9 +22,9 @@ The *Allograph* module has no commands per se. Just write something that it dete
 ### Channel commands
 
 * The plugin configuration defines custom counter commands which can be used by any user to count specific messages.
-  * `!COUNTER`: Count the last message in the current channel toward the chosen `COUNTER`.
-  * `!COUNTER FRAGMENT`: Count the last message in the current channel which contained `FRAGMENT` toward the chosen `COUNTER`.
-* `!uncount COUNTER`: Channel operator-only command. Expunges the last message counted against `COUNTER` from the record.
+  * `!COUNTER`: Count the last message in the current channel toward the chosen *COUNTER*.
+  * `!COUNTER FRAGMENT`: Count the last message in the current channel which contained *FRAGMENT* toward the chosen *COUNTER*.
+* `!uncount COUNTER`: Channel operator-only command. Expunges the last message counted against *COUNTER* from the record.
 
 ## DatabaseNickMappingPlugin
 ### Channel commands
