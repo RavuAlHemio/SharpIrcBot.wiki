@@ -18,6 +18,12 @@ The *Allograph* module has no commands per se. Just write something that it dete
 * `!skittles MESSAGE`: The bot responds with *MESSAGE* painted in the colors of the rainbow.
 * `!tel NUMBER`: Expands a US-style telephone number with letters to its fully numeric equivalent.
 
+## Calc
+### Channel command
+
+* `!calc EXPRESSION`: Calculates the result of *EXPRESSION* and writes it to the channel.
+* `!calcwhere`: Illustrates the part of the last expression whose calculation failed.
+
 ## Counters
 ### Channel commands
 
@@ -25,6 +31,7 @@ The *Allograph* module has no commands per se. Just write something that it dete
   * `!COUNTER`: Count the last message in the current channel toward the chosen *COUNTER*.
   * `!COUNTER FRAGMENT`: Count the last message in the current channel which contained *FRAGMENT* toward the chosen *COUNTER*.
 * `!counted COUNTER`: Shows the last message counted against *COUNTER* in the current channel.
+* `!counterstats COUNTER`: Displays statistics about *COUNTER*.
 * `!uncount COUNTER`: Channel operator-only command. Expunges the last message counted against *COUNTER* in the current channel from the record.
 
 ## DatabaseNickMappingPlugin
@@ -47,6 +54,10 @@ The *Allograph* module has no commands per se. Just write something that it dete
 * `!dmnew COMMANDNAME REGEX`: Channel operator-only command. Defines a new command with the name `COMMANDNAME` (specified without the prefix!) to temporarily kickban the user who last posted a message matching `REGEX`. Commands are defined per channel.
 * `!dmdel COMMANDNAME`: Channel operator-only command. Deletes the previously defined command `COMMANDNAME` in the current channel.
 * `!dmrestore COMMANDNAME`: Channel operator-only command. Restores the previously deleted command `COMMANDNAME` in the current channel.
+* `!dmimmunity NICKNAME CHANNEL`: Channel operator-only command. Makes the user with *NICKNAME* immune to demoderation in *CHANNEL*. Using `GLOBAL` as *CHANNEL* makes the user immune in all channels.
+* `!dmdelimmunity NICKNAME CHANNEL`: Channel operator-only command. Removes the immunity to demoderation of the user with *NICKNAME* in *CHANNEL*. Using `GLOBAL` as *CHANNEL* removes a global immunity entry.
+* `!dmpermaban NICKNAME CHANNEL`: Channel operator-only command. Bans the user with *NICKNAME* from using the demoderation function in *CHANNEL*. Using `GLOBAL` as *CHANNEL* bans the user in all channels.
+* `!dmunpermaban NICKNAME CHANNEL`: Channel operator-only command. Lifts the permanent demoderation function ban on the user with *NICKNAME* in *CHANNEL*. Using `GLOBAL` as *CHANNEL* removes a global permaban.
 
 ## Dice
 ### Channel commands
