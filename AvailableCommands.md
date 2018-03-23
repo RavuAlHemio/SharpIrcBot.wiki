@@ -11,6 +11,15 @@ The *Allograph* module has no commands per se. Just write something that it dete
 
 * `!aka NICK`: List previous nicknames connecting from the IP address of this nickname.
 
+## BanKit
+### Channel commands
+
+* `!timedban NICKNAME DURATION`: Immediately bans *NICKNAME* from the channel, then removes the ban once *DURATION* elapses.
+  * If *NICKNAME* is the nickname of a user in the channel, bans the mask `NICKNAME!*@*` and also kicks the user from the channel.
+  * *NICKNAME* may also be a full `NICK!USER@HOST` mask. In this case, only the timed ban is performed; offending users must be kicked manually.
+  * *DURATION* is a duration string of the format `28d23h59m59s`. Components may be omitted (e.g. `1h30m`) and the largest component in a duration string may overflow its unit (e.g. `48h30m`), but the other components may not (i.e. `1d26h` is invalid).
+  * Aliases for `!timedban` are `!tb`, `!timeban` and `!tkb`. They take the same arguments
+
 ## Belch
 ### Channel commands
 
