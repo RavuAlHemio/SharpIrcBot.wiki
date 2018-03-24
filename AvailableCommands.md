@@ -59,7 +59,9 @@ The *Allograph* module has no commands per se. Just write something that it dete
 ## Demoderation
 ### Channel commands
 * Most channel commands are set up by channel operators. When used, they temporarily kickban the user who had last posted a detected message.
-* `!dmabuse NICK COMMANDNAME`: Channel operator-only command. When the user with nickname `NICK` abuses `COMMANDNAME`, this command reverts the temporary ban on the original target, temporarily bans `NICK` instead, and places `NICK` on cooldown from using `COMMANDNAME` again.
+* `!dmabuse [-b|--ban-time TIME] [-c|--cooldown-time TIME] NICK COMMANDNAME`: Channel operator-only command. When the user with nickname `NICK` abuses `COMMANDNAME`, this command reverts the temporary ban on the original target, temporarily bans `NICK` instead, and places `NICK` on cooldown from using `COMMANDNAME` again.
+  * `-b` or `--ban-time` specifies the time span for which `NICK` is banned from the channel. The syntax is the same as for `!timedban`; the value `0` can be specified to not ban `NICK`.
+  * `-c` or `--cooldown-time` specifies the time span for which `NICK` is banned from using the function. The syntax is the same as for `!timedban`; the value `0` can be specified to not place the user on a cooldown.
 * `!dmnew COMMANDNAME REGEX`: Channel operator-only command. Defines a new command with the name `COMMANDNAME` (specified without the prefix!) to temporarily kickban the user who last posted a message matching `REGEX`. Commands are defined per channel.
 * `!dmdel COMMANDNAME`: Channel operator-only command. Deletes the previously defined command `COMMANDNAME` in the current channel.
 * `!dmrestore COMMANDNAME`: Channel operator-only command. Restores the previously deleted command `COMMANDNAME` in the current channel.
