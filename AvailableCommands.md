@@ -42,6 +42,7 @@ The *Allograph* module has no commands per se. Just write something that it dete
 * `!counted COUNTER`: Shows the last message counted against *COUNTER* in the current channel.
 * `!counterstats COUNTER`: Displays statistics about *COUNTER*.
 * `!uncount COUNTER`: Channel operator-only command. Expunges the last message counted against *COUNTER* in the current channel from the record.
+* `!regexcount COUNTER NICKNAME REGEX`: Count the last message in the current channel spoken by the user with *NICKNAME* and matching the regular expression *REGEX* toward the chosen *COUNTER*. This allows more precise matching than `!COUNTER`.
 
 ## DatabaseNickMappingPlugin
 ### Channel commands
