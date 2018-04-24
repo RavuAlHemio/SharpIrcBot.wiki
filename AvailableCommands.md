@@ -83,6 +83,7 @@ The *Allograph* module has no commands per se. Just write something that it dete
   * `!roll d10-5`: Rolls a ten-sided die and subtracts 5 from the result. (The resulting value is at least −4 and at most 5.)
 * `!yn QUESTION`: Answers a yes/no question.
 * `!decide OPTION or OPTION [or OPTION...]`: Chooses one of a few options. On rueckgr.at, options are delimited using slashes, semicolons, ` xor `, ` oder `, ` or `, or commas, in descending priority (first one to be found wins).
+* `!shuffle OPTION, OPTION[, OPTION...]`: Shuffles a list of options. The separators are the same as for `!decide`.
 
 ## GroupPressure
 
