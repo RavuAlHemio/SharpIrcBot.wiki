@@ -225,6 +225,18 @@ Note: This list is not exhaustive.
 * `!topthanked`: Lists the users who have received the most thanks.
 * `!topgrateful`: Lists the users who have given the most thanks.
 
+## Time
+### Channel commands
+
+* `!time [LOCATION]`: Displays the current time at the given location or, if none is specified, the default location.
+  * `!ltime [LOCATION]`: Same as `!time`, but hides the name of the actual location.
+* `!interval [--days] [--utc] DATE|TIME|DATETIME`: Displays the interval between the current date/time and the specified timestamp.
+  * With `--days`, no attempt is made to calculate the difference in months and years; instead, the total number of days is output.
+  * With `--utc`, the specified timestamp is assumed to be in UTC.
+  * If a date with no year is specified, the current year is assumed. If this date has already passed, the next year is assumed instead.
+    * If the date is not valid next year (e.g. 29th of February), up to eight years in the future are tested and the first future year where the date is valid again is assumed.
+  * If no date is specified, today is assumed. If the time today has already passed, tomorrow is assumed instead.
+
 ## Trivia
 ### Channel commands
 
